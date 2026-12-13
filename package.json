@@ -1,0 +1,17 @@
+{
+  "name": "restaurant-reservation-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client start",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "build": "npm --prefix client run build",
+    "test": "npm run build && npm --prefix client test && npm --prefix server test",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
